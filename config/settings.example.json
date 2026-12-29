@@ -1,0 +1,10 @@
+{
+  "mode": "simulation",
+  "pi_url": "http://raspberrypi.local:8081",
+  "pi_token": "",
+  "interval_s": 1,
+  "timeout_s": 3,
+  "reconnect_s": 2,
+  "stale_s": 5,
+  "retention_days": 30
+}

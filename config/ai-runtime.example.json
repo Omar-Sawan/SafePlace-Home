@@ -1,0 +1,4 @@
+{
+  "models_dir": null,
+  "note": "Optional existing Ollama model-store directory. Copy to ai-runtime.json. Stop an existing Ollama service before changing its model location."
+}

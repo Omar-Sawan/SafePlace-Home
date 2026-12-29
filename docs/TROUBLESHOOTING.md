@@ -1,0 +1,16 @@
+# Troubleshooting
+- Browser cannot connect. Confirm the server terminal is running and check the configured port. Use localhost on the laptop and the laptop's LAN IP on the phone.
+- Phone cannot reach the laptop. Confirm both are on the same LAN. Check private-network firewall rules and router client isolation. Disable guest Wi-Fi isolation only if appropriate for the network you control.
+- Pairing fails. Use the current startup code in the host terminal. Restarting the server changes that code. Repeated mistakes temporarily rate-limit the address.
+- Phone shows stale data. Inspect connection status and the last timestamp. Cached data remains visible with a stale label. Reconnect in Settings or return the source to normal.
+- Pi bridge responds but measurements are missing. Verify the data directory, complete CSV rows, schema version, timestamp timezone, column mapping and device/source fields. The original repository is needed to confirm its exact format.
+- Gas is unavailable. Check gas_sensor_ok, ADC input, existing sensor service logs and calibration. Missing readings are represented as unavailable.
+- Tilt is unavailable. Check calibration_valid, tilt_valid and shaking state. Wait for the original embedded software to resume valid measurements. Use its reference-calibration procedure.
+- Forecast is unavailable. Inspect the reason, source age, source validity and analysis timestamp. In simulation, forecasts begin after five scenario samples. Validation error remains unavailable until real forecast targets have matured.
+- Strong shaking also hides tilt. Motion makes static tilt estimation unreliable. The original source decides when valid tilt returns.
+- APK build says Android SDK missing. Install Android Studio SDK tools and platform 37, configure ANDROID_HOME if necessary, run flutter doctor, and rerun the build script.
+- Mobile notifications are silent. Enable notifications in app Settings and system settings. Notification sound and vibration also depend on operating-system channels. Start background monitoring, check the persistent connection notification and permit background battery use. See ANDROID_ALERTS_1.1.md. The updated server is required.
+- Port already in use. Stop the previous server or set SAFEPLACE_PORT to a free port. Change the mobile URL accordingly.
+- Setup fails in a path with spaces. Run the provided scripts from the extracted folder and keep quotes around paths in custom commands.
+- Source setup lacks npm. Install a compatible Node.js version to rebuild. The included production assets can be used without Node when present.
+- Stop script reports no server PID. Use Ctrl+C in a manually started server terminal. The PID stop script only targets a launcher from this folder.

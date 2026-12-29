@@ -40,4 +40,3 @@ Run Python tests against a separate data root. Review test configuration before 
 ## Credits and usage
 
 Team project involving Omar Sawan and collaborators. The supplied Raspberry Pi examples and original C++ code are preserved as team reference. Qwen3 is a pretrained model from the Qwen team. Whisper and whisper.cpp provide speech recognition. See the bundled notices and individual dependency licenses. Confirm team rights and attribution before public redistribution.
-

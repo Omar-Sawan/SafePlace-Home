@@ -1,0 +1,22 @@
+[Unit]
+Description=SafePlace sensors and local alarms
+After=local-fs.target
+
+[Service]
+Type=simple
+User=safeplace
+Group=safeplace
+SupplementaryGroups=gpio i2c
+WorkingDirectory=/opt/safeplace
+ExecStart=/opt/safeplace/safeplace sensors --hardware --config /etc/safeplace/safeplace.conf
+Restart=on-failure
+RestartSec=2
+UMask=0027
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/safeplace
+TimeoutStopSec=10
+
+[Install]
+WantedBy=multi-user.target

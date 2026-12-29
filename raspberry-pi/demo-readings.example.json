@@ -1,0 +1,10 @@
+{
+  "temperature_c": 29,
+  "humidity_pct": 75,
+  "water_detected": false,
+  "possible_flame": false,
+  "gas_alarm": false,
+  "vibration_alarm": false,
+  "tilt_alarm": false,
+  "motion_detected": false
+}

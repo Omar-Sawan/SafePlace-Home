@@ -1,0 +1,89 @@
+{
+  "server": "https://YOUR-SAFEPLACE-DOMAIN",
+  "node_id": "safeplace-pi",
+  "token": "PASTE_THE_PI_TOKEN_FROM_THE_PAIRED_DASHBOARD",
+  "mode": "simulation",
+  "state_dir": "edge-data",
+  "demo_file": "demo-readings.json",
+  "legacy_data_dir": null,
+  "rfid_access_enabled": false,
+  "servo_return_s": 5,
+  "rule": {
+    "enabled": false,
+    "on_c": 28,
+    "off_c": 26,
+    "hold_s": 15,
+    "min_switch_s": 30,
+    "stale_s": 30,
+    "override_s": 900,
+    "motion_armed": false,
+    "require_motion": false,
+    "vacancy_off": false,
+    "motion_hold_s": 300
+  },
+  "demo": {
+    "temperature_c": 29,
+    "humidity_pct": 65,
+    "water_detected": false,
+    "possible_flame": false,
+    "motion_detected": false
+  },
+  "hardware": {
+    "dht": {
+      "enabled": false,
+      "pin": null
+    },
+    "water": {
+      "enabled": false,
+      "pin": null,
+      "pull_up": false,
+      "active_high": false
+    },
+    "flame": {
+      "enabled": false,
+      "pin": null,
+      "pull_up": false,
+      "active_high": false
+    },
+    "fan": {
+      "enabled": false,
+      "commissioned": false,
+      "pin": null,
+      "active_high": null,
+      "control_mode": "on_off",
+      "electrical_verified": false,
+      "switch_type": "unconfigured"
+    },
+    "servo": {
+      "enabled": false,
+      "commissioned": false,
+      "pin": null,
+      "closed_angle": 30,
+      "open_angle": 90,
+      "min_pulse_ms": 1,
+      "max_pulse_ms": 2
+    },
+    "led": {
+      "enabled": false,
+      "commissioned": false,
+      "pin": null,
+      "active_high": true
+    },
+    "buzzer": {
+      "enabled": false,
+      "commissioned": false,
+      "pin": null,
+      "active_high": true
+    },
+    "rfid": {
+      "enabled": false
+    },
+    "pir": {
+      "enabled": false,
+      "pin": null,
+      "pull_up": false,
+      "active_high": true,
+      "warmup_s": 60
+    }
+  }
+}

@@ -1,0 +1,19 @@
+[Unit]
+Description=SafePlace read-only local file bridge
+After=network.target
+
+[Service]
+Type=simple
+User=REPLACE_WITH_EXISTING_PI_USER
+EnvironmentFile=/etc/safeplace-bridge.env
+ExecStart=/usr/bin/python3 "/REPLACE/PROJECT/raspberry-pi/network-service/bridge.py" --data "/REPLACE/EXISTING/data/hardware" --port 8081
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=read-only
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
+

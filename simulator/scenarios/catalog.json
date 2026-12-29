@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "source": "simulation",
+  "scenarios": [
+    "normal",
+    "gas_leak",
+    "persistent_gas",
+    "strong_shaking",
+    "gradual_tilt",
+    "tilt_alarm",
+    "multiple_hazards",
+    "sensor_failure",
+    "warm_up",
+    "missing_calibration",
+    "alarm_test",
+    "stale",
+    "disconnect",
+    "recovery"
+  ]
+}

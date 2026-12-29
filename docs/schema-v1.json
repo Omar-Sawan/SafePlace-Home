@@ -1,0 +1,454 @@
+{
+  "api_version": "1.0",
+  "telemetry": {
+    "$defs": {
+      "Alarms": {
+        "properties": {
+          "gas": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Gas"
+          },
+          "suspected_earthquake": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Suspected Earthquake"
+          },
+          "tilt": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Tilt"
+          }
+        },
+        "title": "Alarms",
+        "type": "object"
+      }
+    },
+    "additionalProperties": true,
+    "properties": {
+      "schema_version": {
+        "default": 1,
+        "enum": [
+          1,
+          "1",
+          "1.0"
+        ],
+        "title": "Schema Version"
+      },
+      "device_id": {
+        "maxLength": 100,
+        "minLength": 1,
+        "title": "Device Id",
+        "type": "string"
+      },
+      "source": {
+        "enum": [
+          "hardware",
+          "simulation"
+        ],
+        "title": "Source",
+        "type": "string"
+      },
+      "seq": {
+        "minimum": 0,
+        "title": "Seq",
+        "type": "integer"
+      },
+      "timestamp": {
+        "title": "Timestamp",
+        "type": "string"
+      },
+      "uptime_s": {
+        "anyOf": [
+          {
+            "minimum": 0,
+            "type": "number"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Uptime S"
+      },
+      "gas_adc_v": {
+        "anyOf": [
+          {
+            "type": "number"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Gas Adc V"
+      },
+      "gas_response_delta_v": {
+        "anyOf": [
+          {
+            "type": "number"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Gas Response Delta V"
+      },
+      "gas_type": {
+        "default": "Unknown",
+        "title": "Gas Type",
+        "type": "string"
+      },
+      "gas_ppm": {
+        "anyOf": [
+          {
+            "type": "number"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Gas Ppm"
+      },
+      "acceleration_g": {
+        "additionalProperties": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "title": "Acceleration G",
+        "type": "object"
+      },
+      "vibration_rms_g": {
+        "anyOf": [
+          {
+            "type": "number"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Vibration Rms G"
+      },
+      "vibration_peak_g": {
+        "anyOf": [
+          {
+            "type": "number"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Vibration Peak G"
+      },
+      "tilt_change_deg": {
+        "anyOf": [
+          {
+            "type": "number"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Tilt Change Deg"
+      },
+      "gas_sensor_ok": {
+        "anyOf": [
+          {
+            "type": "boolean"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Gas Sensor Ok"
+      },
+      "accelerometer_ok": {
+        "anyOf": [
+          {
+            "type": "boolean"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Accelerometer Ok"
+      },
+      "gas_ready": {
+        "anyOf": [
+          {
+            "type": "boolean"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Gas Ready"
+      },
+      "tilt_valid": {
+        "anyOf": [
+          {
+            "type": "boolean"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Tilt Valid"
+      },
+      "alarms": {
+        "$ref": "#/$defs/Alarms"
+      },
+      "test_active": {
+        "anyOf": [
+          {
+            "type": "boolean"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Test Active"
+      },
+      "calibration_valid": {
+        "anyOf": [
+          {
+            "type": "boolean"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Calibration Valid"
+      },
+      "mq5_conditioned": {
+        "anyOf": [
+          {
+            "type": "boolean"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Mq5 Conditioned"
+      },
+      "storage_ok": {
+        "anyOf": [
+          {
+            "type": "boolean"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Storage Ok"
+      },
+      "outputs_active": {
+        "anyOf": [
+          {
+            "type": "boolean"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Outputs Active"
+      }
+    },
+    "required": [
+      "device_id",
+      "source",
+      "seq",
+      "timestamp"
+    ],
+    "title": "Telemetry",
+    "type": "object"
+  },
+  "event": {
+    "additionalProperties": true,
+    "properties": {
+      "event_id": {
+        "maxLength": 180,
+        "minLength": 1,
+        "title": "Event Id",
+        "type": "string"
+      },
+      "device_id": {
+        "title": "Device Id",
+        "type": "string"
+      },
+      "timestamp": {
+        "title": "Timestamp",
+        "type": "string"
+      },
+      "source": {
+        "enum": [
+          "hardware",
+          "simulation"
+        ],
+        "title": "Source",
+        "type": "string"
+      },
+      "type": {
+        "title": "Type",
+        "type": "string"
+      },
+      "state": {
+        "title": "State",
+        "type": "string"
+      },
+      "value": {
+        "anyOf": [
+          {
+            "type": "number"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Value"
+      },
+      "detail": {
+        "default": "",
+        "title": "Detail",
+        "type": "string"
+      },
+      "origin": {
+        "default": "embedded",
+        "enum": [
+          "embedded",
+          "backend",
+          "simulator"
+        ],
+        "title": "Origin",
+        "type": "string"
+      },
+      "confirmed_earthquake": {
+        "default": false,
+        "title": "Confirmed Earthquake",
+        "type": "boolean"
+      },
+      "severity": {
+        "default": "info",
+        "enum": [
+          "info",
+          "warning",
+          "critical"
+        ],
+        "title": "Severity",
+        "type": "string"
+      }
+    },
+    "required": [
+      "event_id",
+      "device_id",
+      "timestamp",
+      "source",
+      "type",
+      "state"
+    ],
+    "title": "Event",
+    "type": "object"
+  },
+  "settings": {
+    "properties": {
+      "mode": {
+        "default": "simulation",
+        "enum": [
+          "hardware",
+          "simulation"
+        ],
+        "title": "Mode",
+        "type": "string"
+      },
+      "pi_url": {
+        "default": "http://raspberrypi.local:8081",
+        "title": "Pi Url",
+        "type": "string"
+      },
+      "pi_token": {
+        "default": "",
+        "title": "Pi Token",
+        "type": "string"
+      },
+      "interval_s": {
+        "default": 1,
+        "maximum": 60,
+        "minimum": 0.2,
+        "title": "Interval S",
+        "type": "number"
+      },
+      "timeout_s": {
+        "default": 3,
+        "maximum": 30,
+        "minimum": 0.2,
+        "title": "Timeout S",
+        "type": "number"
+      },
+      "reconnect_s": {
+        "default": 2,
+        "maximum": 60,
+        "minimum": 0.2,
+        "title": "Reconnect S",
+        "type": "number"
+      },
+      "stale_s": {
+        "default": 5,
+        "maximum": 300,
+        "minimum": 2,
+        "title": "Stale S",
+        "type": "number"
+      },
+      "retention_days": {
+        "default": 30,
+        "maximum": 3650,
+        "minimum": 1,
+        "title": "Retention Days",
+        "type": "integer"
+      }
+    },
+    "title": "Settings",
+    "type": "object"
+  }
+}

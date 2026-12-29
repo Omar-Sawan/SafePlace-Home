@@ -1,0 +1,2 @@
+websockets==17.4
+# Hardware-only optional drivers: install requirements-hardware.txt on the Pi.

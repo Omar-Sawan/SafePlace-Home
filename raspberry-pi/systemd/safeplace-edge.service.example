@@ -1,0 +1,12 @@
+[Unit]
+Description=SafePlace outbound Pi agent and local rules
+After=network-online.target
+[Service]
+User=YOUR_PI_USER
+WorkingDirectory=/home/YOUR_PI_USER/SafePlace-Pi
+ExecStart=/home/YOUR_PI_USER/SafePlace-Pi/.venv/bin/python -m edge.agent --config pi-config.json
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+[Install]
+WantedBy=multi-user.target
